@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox spacing="15" alignment="CENTER"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.montagemlanche.HelloController"
+      style="-fx-padding: 20;">
+
+    <Label text="Montagem de Lanche" style="-fx-font-size: 22px;"/>
+
+    <TextField fx:id="txtNome" promptText="Nome do cliente" prefWidth="250"/>
+
+    <ComboBox fx:id="comboPao" promptText="Tipo de pão" prefWidth="250"/>
+
+    <VBox spacing="5">
+        <Label text="Tipo de carne:" style="-fx-font-weight: bold;"/>
+        <RadioButton fx:id="rbBovina" text="Bovina"/>
+        <RadioButton fx:id="rbFrango" text="Frango"/>
+        <RadioButton fx:id="rbSoja" text="Soja"/>
+    </VBox>
+
+    <VBox spacing="5">
+        <Label text="Adicionais:" style="-fx-font-weight: bold;"/>
+        <CheckBox fx:id="cbQueijo" text="Queijo"/>
+        <CheckBox fx:id="cbBacon" text="Bacon"/>
+        <CheckBox fx:id="cbSalada" text="Salada"/>
+        <CheckBox fx:id="cbMolho" text="Molho"/>
+    </VBox>
+
+    <Button text="Gerar Pedido" onAction="#onGerarPedido"/>
+
+    <Label fx:id="lblResultado" wrapText="true" style="-fx-font-size: 16px;"/>
+
+</VBox>
